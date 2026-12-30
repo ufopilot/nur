@@ -1,0 +1,6 @@
+{
+  "name": "Nūr — Quran Atmosphere & Visual Recitation",
+  "description": "Meditativer Quran Visualizer mit audio-reaktiver Grafik, Wort-für-Wort-Hervorhebung, Zen-Modus und Ayah-Karten-Export — komplett ohne Datenbank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

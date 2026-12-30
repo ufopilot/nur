@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Amiri Quran", "Scheherazade New", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --nur-bg: #070d0b;
+    --nur-accent: #5eead4;
+    --nur-accent-soft: rgba(94, 234, 212, 0.14);
+    --nur-accent-glow: rgba(16, 185, 129, 0.28);
+    --nur-surface: rgba(255, 255, 255, 0.035);
+    --nur-border: rgba(255, 255, 255, 0.09);
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--nur-bg);
+    font-family: var(--font-sans);
+    overflow: hidden;
+  }
+
+  /* Custom refined scrollbars for drawers */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.26);
+  }
+}
+
+.font-arabic-verse {
+  font-family: var(--font-arabic);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.font-display-serif {
+  font-family: var(--font-display);
+}
+
+.glass-panel {
+  background: rgba(8, 12, 11, 0.72);
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.glass-dock {
+  background: rgba(10, 14, 13, 0.62);
+  backdrop-filter: blur(20px) saturate(130%);
+  -webkit-backdrop-filter: blur(20px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-verse-enter {
+  animation: subtleFadeUp 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom hairline range slider for audio scrubbing */
+input[type="range"].nur-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].nur-slider::-webkit-slider-runnable-track {
+  height: 2px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+input[type="range"].nur-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 11px;
+  width: 11px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  margin-top: -4.5px;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].nur-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.2);
+}
+
+input[type="range"].nur-slider::-moz-range-track {
+  height: 2px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+input[type="range"].nur-slider::-moz-range-thumb {
+  height: 11px;
+  width: 11px;
+  border: none;
+  border-radius: 9999px;
+  background: #f8fafc;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-verse-enter {
+    animation: none;
+  }
+}
