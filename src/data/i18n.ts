@@ -119,8 +119,8 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     navAppearance: 'Darstellung',
     navBookmarks: 'Lesezeichen',
     navExport: 'Export',
-    zenEnter: 'Zen-Modus',
-    zenExit: 'Zen beenden',
+    zenEnter: 'Ruhe-Modus',
+    zenExit: 'Ruhe beenden',
 
     loadingSurah: 'Sure wird geladen…',
     noVerseData: 'Keine Versdaten verfügbar.',
@@ -232,7 +232,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     shortcutPlayPause: 'Play / Pause',
     shortcutArrows: '← / →',
     shortcutPrevNext: 'Vor / Zurück',
-    shortcutZen: 'Zen-Modus',
+    shortcutZen: 'Ruhe-Modus',
     shortcutSurahs: 'Suren-Liste',
 
     bookmarksHeading: 'Lesezeichen',
@@ -415,8 +415,8 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     navAppearance: 'Display',
     navBookmarks: 'Bookmarks',
     navExport: 'Export',
-    zenEnter: 'Zen Mode',
-    zenExit: 'Exit Zen',
+    zenEnter: 'Calm Mode',
+    zenExit: 'Exit Calm',
 
     loadingSurah: 'Loading surah…',
     noVerseData: 'No verse data available.',
@@ -528,7 +528,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     shortcutPlayPause: 'Play / Pause',
     shortcutArrows: '← / →',
     shortcutPrevNext: 'Prev / Next',
-    shortcutZen: 'Zen Mode',
+    shortcutZen: 'Calm Mode',
     shortcutSurahs: 'Surah list',
 
     bookmarksHeading: 'Bookmarks',
@@ -563,8 +563,8 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     navAppearance: 'Apparence',
     navBookmarks: 'Favoris',
     navExport: 'Exporter',
-    zenEnter: 'Mode Zen',
-    zenExit: 'Quitter Zen',
+    zenEnter: 'Mode Calme',
+    zenExit: 'Quitter Calme',
 
     loadingSurah: 'Chargement de la sourate…',
     noVerseData: 'Aucune donnée de verset disponible.',
@@ -676,7 +676,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     shortcutPlayPause: 'Lecture / Pause',
     shortcutArrows: '← / →',
     shortcutPrevNext: 'Précédent / Suivant',
-    shortcutZen: 'Mode Zen',
+    shortcutZen: 'Mode Calme',
     shortcutSurahs: 'Liste des sourates',
 
     bookmarksHeading: 'Favoris',
@@ -711,8 +711,8 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     navAppearance: 'Apariencia',
     navBookmarks: 'Marcadores',
     navExport: 'Exportar',
-    zenEnter: 'Modo Zen',
-    zenExit: 'Salir de Zen',
+    zenEnter: 'Modo Calma',
+    zenExit: 'Salir de Calma',
 
     loadingSurah: 'Cargando sura…',
     noVerseData: 'No hay datos del verso disponibles.',
@@ -824,7 +824,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     shortcutPlayPause: 'Reproducir / Pausa',
     shortcutArrows: '← / →',
     shortcutPrevNext: 'Anterior / Siguiente',
-    shortcutZen: 'Modo Zen',
+    shortcutZen: 'Modo Calma',
     shortcutSurahs: 'Lista de suras',
 
     bookmarksHeading: 'Marcadores',
