@@ -7,11 +7,16 @@ import {
   TRANSLATIONS,
 } from '../data/constants';
 import {
+  FRENCH_SURAH_MEANINGS,
+  SPANISH_SURAH_MEANINGS,
+} from '../data/surahMeanings';
+import {
   AyahData,
   ReciterId,
   SurahMeta,
   SurahPayload,
   TranslationLang,
+  UiLang,
   WordTiming,
 } from '../types';
 
@@ -54,9 +59,21 @@ function safeLocalSet(key: string, value: string): void {
   }
 }
 
-export function getSurahMeaningLabel(meta: SurahMeta, lang: TranslationLang): string {
-  if (lang === 'de' && GERMAN_SURAH_MEANINGS[meta.number]) {
+export function getSurahMeaningLabel(
+  meta: SurahMeta,
+  uiLang: UiLang = 'de'
+): string {
+  if (uiLang === 'de' && GERMAN_SURAH_MEANINGS[meta.number]) {
     return GERMAN_SURAH_MEANINGS[meta.number];
+  }
+  if (uiLang === 'fr' && FRENCH_SURAH_MEANINGS[meta.number]) {
+    return FRENCH_SURAH_MEANINGS[meta.number];
+  }
+  if (uiLang === 'es' && SPANISH_SURAH_MEANINGS[meta.number]) {
+    return SPANISH_SURAH_MEANINGS[meta.number];
+  }
+  if (uiLang === 'ar') {
+    return meta.name.replace(/^سُورَةُ\s*/, '');
   }
   return meta.englishNameTranslation;
 }

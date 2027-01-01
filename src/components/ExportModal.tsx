@@ -227,7 +227,7 @@ export function ExportModal({
       } else {
         ctx.direction = 'ltr';
         ctx.font = `500 22px "Cormorant Garamond", Georgia, serif`;
-        const meaning = getSurahMeaningLabel(meta, lang);
+        const meaning = getSurahMeaningLabel(meta, uiLang);
         ctx.fillText(
           `${meta.englishName} · ${meaning} · ${meta.number}:${ayah.numberInSurah}`,
           w / 2,
@@ -235,10 +235,17 @@ export function ExportModal({
         );
       }
 
-      ctx.direction = 'ltr';
-      ctx.font = `400 18px "Cormorant Garamond", Georgia, serif`;
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.35)';
-      ctx.fillText('Nūr', w / 2, h - margin - 18);
+      if (isRtl) {
+        ctx.direction = 'rtl';
+        ctx.font = `400 22px "Amiri Quran", "Scheherazade New", Georgia, serif`;
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.38)';
+        ctx.fillText('التنزيل', w / 2, h - margin - 18);
+      } else {
+        ctx.direction = 'ltr';
+        ctx.font = `400 18px "Cormorant Garamond", Georgia, serif`;
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.38)';
+        ctx.fillText('Attanzil · التنزيل', w / 2, h - margin - 18);
+      }
     };
 
     render();

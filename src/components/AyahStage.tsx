@@ -93,7 +93,7 @@ export function AyahStage({
   }
 
   const fontSize = getArabicFontSize(words.length, arabicScale);
-  const meaning = getSurahMeaningLabel(meta, lang);
+  const meaning = getSurahMeaningLabel(meta, uiLang);
   const revelation = getRevelationLabel(meta.revelationType, uiLang);
   const displaySurahName =
     uiLang === 'ar' ? meta.name.replace(/^سُورَةُ\s*/, '') : meta.englishName;

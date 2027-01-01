@@ -19,8 +19,8 @@ interface AppearancePopoverProps {
 
 const VISUAL_MODE_IDS: VisualModeId[] = ['aurora', 'geometry', 'minimal'];
 const UI_LANG_OPTIONS: { id: UiLang; label: string }[] = [
-  { id: 'de', label: 'Deutsch' },
   { id: 'ar', label: 'العربية' },
+  { id: 'de', label: 'Deutsch' },
   { id: 'en', label: 'English' },
   { id: 'fr', label: 'Français' },
   { id: 'es', label: 'Español' },

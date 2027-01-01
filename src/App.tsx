@@ -555,9 +555,12 @@ export default function App() {
             closeAllOverlays();
             setSurahDrawerOpen(true);
           }}
-          className="font-display-serif text-2xl font-medium tracking-[0.04em] text-white/95 hover:text-white transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          className="flex items-baseline gap-2 font-display-serif text-2xl font-medium tracking-[0.03em] text-white/95 hover:text-white transition-colors whitespace-nowrap shrink-0 cursor-pointer"
         >
-          Nūr
+          <span>Attanzil</span>
+          <span className="font-arabic-verse text-xl text-white/80" lang="ar" dir="rtl">
+            التنزيل
+          </span>
         </button>
 
         {/* Zone 2: 4 concise single-line text nav links */}
@@ -614,8 +617,8 @@ export default function App() {
           >
             {(
               [
-                { id: 'de', label: 'DE' },
                 { id: 'ar', label: 'عربي' },
+                { id: 'de', label: 'DE' },
                 { id: 'en', label: 'EN' },
                 { id: 'fr', label: 'FR' },
                 { id: 'es', label: 'ES' },
@@ -634,7 +637,7 @@ export default function App() {
                     }
                   }}
                   aria-pressed={active}
-                  className={`px-2 py-1 rounded-full text-[11px] font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`px-2.5 py-1 rounded-full text-[11px] font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/35 ${
                     active
                       ? 'bg-white/[0.14] text-white'
                       : 'text-white/50 hover:text-white/85'

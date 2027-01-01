@@ -252,7 +252,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     arabicOnly: 'Nur Arabisch',
     downloadPng: 'PNG herunterladen',
     saved: 'Gespeichert',
-    exportFilePrefix: 'nur-sure',
+    exportFilePrefix: 'attanzil-sure',
 
     toastAudioError: 'Audio konnte nicht geladen werden.',
     toastAudioUnavailable: 'Audio-Wiedergabe nicht möglich.',
@@ -400,7 +400,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     arabicOnly: 'النص العربي فقط',
     downloadPng: 'تنزيل PNG',
     saved: 'تم الحفظ',
-    exportFilePrefix: 'nur-surah',
+    exportFilePrefix: 'attanzil-surah',
 
     toastAudioError: 'تعذر تحميل التلاوة الصوتية.',
     toastAudioUnavailable: 'التشغيل الصوتي غير متاح حالياً.',
@@ -548,7 +548,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     arabicOnly: 'Arabic only',
     downloadPng: 'Download PNG',
     saved: 'Saved',
-    exportFilePrefix: 'nur-surah',
+    exportFilePrefix: 'attanzil-surah',
 
     toastAudioError: 'Audio could not be loaded.',
     toastAudioUnavailable: 'Audio playback unavailable.',
@@ -696,7 +696,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     arabicOnly: 'Arabe uniquement',
     downloadPng: 'Télécharger PNG',
     saved: 'Enregistré',
-    exportFilePrefix: 'nur-sourate',
+    exportFilePrefix: 'attanzil-sourate',
 
     toastAudioError: 'Impossible de charger l’audio.',
     toastAudioUnavailable: 'Lecture audio indisponible.',
@@ -844,7 +844,7 @@ export const UI_COPY: Record<UiLang, UiCopy> = {
     arabicOnly: 'Solo árabe',
     downloadPng: 'Descargar PNG',
     saved: 'Guardado',
-    exportFilePrefix: 'nur-sura',
+    exportFilePrefix: 'attanzil-sura',
 
     toastAudioError: 'No se pudo cargar el audio.',
     toastAudioUnavailable: 'Reproducción de audio no disponible.',

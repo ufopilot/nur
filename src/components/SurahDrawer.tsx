@@ -78,7 +78,7 @@ export function SurahDrawer({
       if (activeTab === 'long' && s.numberOfAyahs <= 100) return false;
 
       if (!q) return true;
-      const meaning = getSurahMeaningLabel(s, lang).toLowerCase();
+      const meaning = getSurahMeaningLabel(s, uiLang).toLowerCase();
       return (
         String(s.number).includes(q) ||
         s.englishName.toLowerCase().includes(q) ||
@@ -248,7 +248,7 @@ export function SurahDrawer({
                                   {isRtl ? s.name.replace(/^سُورَةُ\s*/, '') : s.englishName}
                                 </p>
                                 <p className="text-xs text-white/45 truncate">
-                                  {isRtl ? s.englishName : getSurahMeaningLabel(s, lang)} ·{' '}
+                                  {isRtl ? s.englishName : getSurahMeaningLabel(s, uiLang)} ·{' '}
                                   <span className="tabular-nums">
                                     {s.numberOfAyahs} {copy.versesLabel}
                                   </span>
@@ -309,7 +309,7 @@ export function SurahDrawer({
                             </span>
                           </div>
                           <p className="text-[11px] text-white/45 mt-0.5 truncate">
-                            {isRtl ? s.englishName : getSurahMeaningLabel(s, lang)}
+                            {isRtl ? s.englishName : getSurahMeaningLabel(s, uiLang)}
                           </p>
                         </button>
                       );
@@ -359,7 +359,7 @@ export function SurahDrawer({
                                 {isRtl ? s.name.replace(/^سُورَةُ\s*/, '') : s.englishName}
                               </p>
                               <p className="text-xs text-white/45 truncate mt-0.5">
-                                {isRtl ? s.englishName : getSurahMeaningLabel(s, lang)}
+                                {isRtl ? s.englishName : getSurahMeaningLabel(s, uiLang)}
                                 <span aria-hidden="true" className="mx-1.5 text-white/25">
                                   ·
                                 </span>
